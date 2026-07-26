@@ -1,0 +1,16 @@
+{
+  "name": "chap-chanliya-w9",
+  "version": "1.0.0",
+  "description": "Academic performance reports API with Sequelize and SQLite",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.0",
+    "express": "^4.19.0",
+    "sequelize": "^6.37.0",
+    "sqlite3": "^5.0.0"
+  }
+}
